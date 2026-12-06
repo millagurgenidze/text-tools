@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-bg: #f0fdfa;
+    --color-card: #ffffff;
+    --color-text: #134e4a;
+    --color-accent: #0f766e;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+.tools {
+    max-width: 480px;
+    margin: 56px auto;
+    padding: 32px 24px;
+    background-color: var(--color-card);
+    border-radius: 16px;
+}
+
+.tools-title {
+    margin-bottom: 8px;
+    color: var(--color-accent);
+}
+
+.tools-text {
+    margin-bottom: 16px;
+}
+
+.tools-list {
+    padding-left: 20px;
+}
